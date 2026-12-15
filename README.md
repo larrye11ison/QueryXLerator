@@ -1,3 +1,9 @@
+# ARCHIVED
+
+This repo has not been used or actively maintained for years. The 
+[SqlPhanos](https://github.com/larrye11ison/SqlPhanos) project
+has basically taken on the functionality previously provided here.
+
 # QueryXLerator
 Utility for creating Excel (xlsx) files from SQL Server Queries
 
